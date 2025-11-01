@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Myself - BSIT Student Profile</title>
+
+  <style>
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      background-image: url("https://www.pngkey.com/png/full/422-4225248_circuit-bg-big-dark-diagram.png"); 
+      background-size: cover;        
+      background-repeat: no-repeat;  
+      background-position: center;   
+      background-attachment: fixed;  
+      color: #222;
+      margin: 0;
+      padding: 0;
+      line-height: 1.7;
+    }
+
+    header {
+      text-align: center;
+      background-color: #1e3a8a;
+      color: white;
+      padding: 40px 20px;
+    }
+
+    header em {
+      color: #cbd5e1;
+    }
+
+    h2 {
+      color: #1e3a8a;
+    }
+
+    table {
+      width: 70%;
+      margin: auto;
+      background-color: white;
+      padding: 40px;
+      border-radius: 15px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    td {
+      text-align: justify;
+      font-size: 20px;
+    }
+
+    ul {
+      margin-left: 40px;
+      font-size: 20px;
+    }
+
+    footer {
+      text-align: center;
+      background-color: #1e3a8a;
+      color: white;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    .profile-picture {
+      display: block;
+      margin: 30px auto;
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #1e3a8a;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+      cursor: pointer;
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    .profile-picture.zoomed {
+      transform: scale(2);
+      box-shadow: 0 4px 25px rgba(0,0,0,0.6);
+      z-index: 10;
+    }
+
+    /* Section container styles */
+    .section {
+      display: none;
+      animation: fadeIn 0.6s ease;
+    }
+
+    .section.active {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Navigation buttons */
+    .nav-buttons {
+      text-align: center;
+      margin-top: 20px;
+    }
+
+    button {
+      background-color: #1e3a8a;
+      color: white;
+      border: none;
+      padding: 12px 24px;
+      border-radius: 8px;
+      cursor: pointer;
+      margin: 5px;
+      font-size: 18px;
+      transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #2563eb;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+  
+    <br><br>
+    <em><big><big><big><big><big>My Portfolio</big></big></big></big></big></em>
+  </header>
+
+  <!-- Profile Picture -->
+  <img src="lalala.png" alt="Profile Picture" class="profile-picture" id="profilePic">
+
+  <table>
+    <tr>
+      <td>
+        <!-- SECTION 1 -->
+        <div class="section active" id="section1">
+          <h2>Personal Information</h2>
+          <p>
+            My name is <b>Joel M Soriano</b>, and I am a dedicated student pursuing a 
+            <b>Bachelor of Science in Information Technology (BSIT)</b>. 
+            I live in <b>SGR Village, Temperance Street, Catalunan Grande, Davao City</b> and currently study at <b>Davao Vision College (DVC)</b>. 
+            I am passionate about learning how technology shapes our world and how programming empowers innovation.
+          </p>
+          <p>
+            I consider myself a curious and creative learner who enjoys solving problems, exploring new ideas,
+            and understanding how systems and software work behind the scenes.
+          </p>
+        </div>
+
+        <!-- SECTION 2 -->
+        <div class="section" id="section2">
+          <h2>Educational Background</h2>
+          <ul>
+            <li>Currently studying BSIT at DVC</li>
+            <li>Completed Senior High School with EIM strand</li>
+            <li>Participated in computer hardware repairs</li>
+          </ul>
+        </div>
+
+        <!-- SECTION 3 -->
+        <div class="section" id="section3">
+          <h2>My Hobbies and Interests</h2>
+          <p>I enjoy activities that help me relax and improve my skills:</p>
+          <ul>
+            <li>Exploring new programming concepts and tools</li>
+            <li>Playing video games and studying game design</li>
+            <li>Listening to metal/melodic music</li>
+            <li>Watching technology-related videos and tutorials on YouTube</li>
+            <li>Scrolling Facebook</li>
+          </ul>
+        </div>
+
+        <!-- SECTION 4 -->
+        <div class="section" id="section4">
+          <h2>My Ambition in Life</h2>
+          <p>
+            My ambition is to become a successful software developer or IT professional who creates solutions 
+            that make people’s lives easier and more connected. I dream of working in the tech industry, 
+            building applications, websites, or systems that can help businesses and communities grow. 
+            One day, I also hope to teach or mentor future IT students to share my knowledge and experience.
+          </p>
+        </div>
+
+        <!-- SECTION 5 -->
+        <div class="section" id="section5">
+          <h2>Why I Chose the BSIT Course</h2>
+          <p>
+            I chose BSIT because it aligns with my passion for technology and innovation. 
+            The course allows me to explore various aspects of information systems, programming, and computer networks. 
+            I love learning how technology works, from the smallest code to large-scale systems that power our modern world.
+          </p>
+          <p>
+            BSIT helps me understand how technology connects people, improves communication, 
+            and changes the way we live and work. It inspires me to be creative and think critically.
+          </p>
+        </div>
+
+        <!-- SECTION 6 -->
+        <div class="section" id="section6">
+          <h2>The Importance of Programming Languages</h2>
+          <p>
+            Programming languages are the foundation of all digital technology. 
+            They allow humans to communicate with computers and bring ideas to life through applications, 
+            websites, and systems. Understanding programming languages like <b>Java</b> and <b>C++</b> 
+            gives us the power to automate tasks, analyze data, and solve real-world problems efficiently.
+          </p>
+          <p>
+            As a BSIT student, learning programming languages helps me think logically and improve my problem-solving skills. 
+            They are not just tools , they are the keys to innovation, creativity, and success in the modern world.
+          </p>
+        </div>
+
+        <!-- Navigation Buttons -->
+        <div class="nav-buttons">
+          <button id="prevBtn">⬅ Back</button>
+          <button id="nextBtn">Next ➡</button>
+        </div>
+      </td>
+    </tr>
+  </table>
+
+  <footer>
+    <p><b>Created by:</b> Joel M Soriano</p>
+    <p>BSIT Student</p>
+  </footer>
+
+  <script>
+    // Profile Picture Zoom
+    const profilePic = document.getElementById("profilePic");
+    profilePic.addEventListener("click", () => {
+      profilePic.classList.toggle("zoomed");
+    });
+
+    // Section navigation
+    const sections = document.querySelectorAll(".section");
+    const nextBtn = document.getElementById("nextBtn");
+    const prevBtn = document.getElementById("prevBtn");
+    let current = 0;
+
+    function showSection(index) {
+      sections.forEach((section, i) => {
+        section.classList.toggle("active", i === index);
+      });
+      prevBtn.style.display = index === 0 ? "none" : "inline-block";
+      nextBtn.style.display = index === sections.length - 1 ? "none" : "inline-block";
+    }
+
+    nextBtn.addEventListener("click", () => {
+      if (current < sections.length - 1) current++;
+      showSection(current);
+    });
+
+    prevBtn.addEventListener("click", () => {
+      if (current > 0) current--;
+      showSection(current);
+    });
+
+    // Initialize
+    showSection(current);
+  </script>
+</body>
+</html>
